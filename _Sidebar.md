@@ -1,5 +1,5 @@
 ## Planeación
-[Contrato](link_contrato)
+[Contrato](Contrato)
 -------
 ## Análisis
 -------
