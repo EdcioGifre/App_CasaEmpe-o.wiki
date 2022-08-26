@@ -1,5 +1,6 @@
 ## Planeación
 [Contrato](Contrato)
+-------
 [Acta inicio](Acta_inicio)
 -------
 ## Análisis
