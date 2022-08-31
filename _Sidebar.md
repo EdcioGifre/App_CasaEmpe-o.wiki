@@ -1,7 +1,7 @@
 ## Planeación
 [Contrato](Contrato)
 -------
-[Acta Inicio](Acta Inicio)
+[Acta Inicio](Acta_Inicio)
 -------
 [Cronograma](Cronograma)
 -------
