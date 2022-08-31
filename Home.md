@@ -1,1 +1,10 @@
-Welcome to the App_CasaEmpe-o wiki!
+UNIVERSIDAD CENTRAL
+
+FACULTAD DE INGENIERÍA Y CIENCIAS BÁSICAS
+
+INGENIERIA DE SOFTWARE 1
+
+PROSOR:
+ING. Giovanny Alexander Briceño Riveros
+
+2022
