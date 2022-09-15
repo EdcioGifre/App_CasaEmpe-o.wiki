@@ -1,2 +1,2 @@
-Acta de requerimientos firmado por los representes del equipo desarrollador y el cliente 
+Acta de requerimientos firmado por los representes
 [Descargar acta]()
