@@ -1,10 +1,4 @@
 | Código | Descripción | usuario | Desarrollador |
 | ------------- | ------------- | ------------- | ------------- |
-| RQ1 |  | USUARIO | DESARROLALDOR |
-| RQ2 |  | USUARIO | DESARROLALDOR |
-| RQ3 |  | USUARIO | DESARROLALDOR |
-| RQ4 |  | USUARIO | DESARROLALDOR |
-| RQ5 |  | USUARIO | DESARROLALDOR |
-| RQ6 |  | USUARIO | DESARROLALDOR |
-| RQ7 |  | USUARIO | DESARROLALDOR |
-| RQ8 |  | USUARIO | DESARROLALDOR |
+| RQ1 | Compra productos por empeño: la aplicación solicita el vendedor del producto su nombre y cedula para posteriormente generar el recibo de empeño sobre el producto | USUARIO | DESARROLALDOR |
+| RQ2 | Venta de los productos: | USUARIO | DESARROLALDOR |
