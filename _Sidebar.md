@@ -13,6 +13,10 @@
 -------
 ## Diseño
 -------
+[Diagrama Casos de Uso](Diagrama_Casos)
+-------
+[Documentación Casos de Uso](Documentacion_Casos)
+-------
 ## Construcción
 -------
 ## pruebas
