@@ -23,6 +23,6 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3.validar el producto a empeñar | 3.1.al validar el producto, este debe ser agragado a la lista de empeño |
+| 3.validar el producto a empeñar | 3.1.al validar el producto, este debe ser agregado a la lista de empeño |
 | 4.generar recibo | 4.1.siel recibo no se pudo generar, mostrar "error, no se pudo generar el recibo" |
 |  | 4.2.si el recibo se genero, mostrar "recibo generado y listo para imprimir" |
