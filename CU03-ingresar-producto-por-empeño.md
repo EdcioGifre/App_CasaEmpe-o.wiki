@@ -3,7 +3,7 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | FREDY USSA - 22/09/2022 |
-| Nombre | MOSTRAR LISTA DE EMPEÑOS |
+| Nombre | INGRESAR PRODUCTO POR EMPEÑO |
 | Descripción | Para ingresar el producto al sistema se ingresa código del producto, nombre del producto, valor por el cual se empeño, fecha de empeño del producto, fecha final del empeño; el usuario debe ver en una lista, todos los productos que están en empeño, con todos los datos ingresados anteriormente mencionados; cuando el producto llegue al día final de empeño, inmediatamente al día siguiente el producto pasara a la lista de productos en venta |
 | Datos entrada| -código del producto -nombre del producto -valor por el cual se empeño -fecha de empeño del producto -fecha final del empeño |
 | Datos salida| mensaje de producto agregado |
