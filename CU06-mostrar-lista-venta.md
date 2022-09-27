@@ -19,6 +19,8 @@
 
 ## Excepciones
 
+## Excepciones
+
 | Paso | Solución|
 | -----| ---- |
 | 3.validar el código | 3.1.digita el código incorrectamente(caracteres especiales y letras) |
