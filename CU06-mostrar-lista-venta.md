@@ -23,6 +23,4 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3.validar el código | 3.1.digita el código incorrectamente(caracteres especiales y letras) |
-| 4.buscar el producto | 4.1.si el producto no se encontró, mostrar "producto no encontrado" |
-|  | 4.2.si la lista esta vacía y le dan buscar un producto, mostrar "la lista esta vacía, no se puede buscar"|
+| 1.click en botón agregar | 1.1.si por cualquier razón no se logro agregar el producto, mostrar "el producto no pudo ser agregado") |
