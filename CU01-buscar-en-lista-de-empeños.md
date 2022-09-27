@@ -8,7 +8,6 @@
 | Datos entrada| Código producto |
 | Datos salida| Lista con los siguientes encabezados: cedula dueño, código del producto, nombre del producto, valor de empeño, fecha inicio y fin del empeño |
 | Actor | usuario |
-| Requerimiento  base  |
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 
@@ -16,11 +15,11 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que la fecha de nacimiento menor a hoy|
-| | 5. Validar la fecha de cita sea mayor a hoy|
-| | 6. Validar el tipo de fecha según la edad
+| 1.digitar código |  |
+| 2.click en botón buscar | 3.validar el código |
+| | 4.buscar el producto |
+| | 5.mostar el producto encontrado |
+
 ## Excepciones
 
 | Paso | Solución|
