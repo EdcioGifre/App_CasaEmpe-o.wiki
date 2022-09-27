@@ -5,11 +5,7 @@
 | Autor | FREDY USSA - 22/09/2022 |
 | Nombre | MOSTRAR LISTA DE EMPEÑOS |
 | Descripción |Se pedirá al usuario únicamente el código del producto, cuando se realice la búsqueda, el articulo encontrado debe mostrar cedula dueño, código del producto, nombre del producto, valor de empeño, fecha inicio y fin del empeño |
-| Datos entrada| -código del producto
--nombre del producto
--valor por el cual se empeño
--fecha de empeño del producto
--fecha final del empeño |
+| Datos entrada| -código del producto -nombre del producto -valor por el cual se empeño -fecha de empeño del producto -fecha final del empeño |
 | Datos salida| Lista con los siguientes encabezados: cedula dueño, código del producto, nombre del producto, valor de empeño, fecha inicio y fin del empeño |
 | Actor | sistema |
 | Precondiciones  | Ingresar producto para empeño(click en agregar) |
