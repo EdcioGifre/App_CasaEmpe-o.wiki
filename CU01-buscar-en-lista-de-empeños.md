@@ -2,11 +2,11 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | Vinni - 17/03/2022 |
-| Nombre | Crear Cita |
-| Descripción | Crear una cita con los datos de nombre, identificación y fecha de Nacimiento del paciente, fecha de la cita y tipo de cita (Odontología, Medicina general y Medicina Pediátrica. ) |
-| Datos entrada| nombre, identificación y fecha de Nacimiento del paciente, fecha de la cita y tipo de cita |
-| Datos salida| N/A |
+| Autor | FREDY USSA - 22/09/2022 |
+| Nombre | BUSCAR EN LISTA DE EMPEÑOS |
+| Descripción |Se pedirá al usuario únicamente el código del producto, cuando se realice la búsqueda, el articulo encontrado debe mostrar cedula dueño, código del producto, nombre del producto, valor de empeño, fecha inicio y fin del empeño |
+| Datos entrada| Código producto |
+| Datos salida| Lista con los siguientes encabezados: cedula dueño, código del producto, nombre del producto, valor de empeño, fecha inicio y fin del empeño |
 | Actor | usuario |
 | Requerimiento  base  |
 | Precondiciones  | N/A|
