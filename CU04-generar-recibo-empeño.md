@@ -7,7 +7,7 @@
 | Descripción | El recibo de empeño debe tener la siguiente información, nombre dueño, cedula dueño, código del producto, nombre del producto, valor de empeño, fecha inicio y fin del empeño, nombre y NIT de la casa de empeño. |
 | Datos entrada| -nombre dueño -cedula dueño -código del producto -nombre del producto -valor de empeño -fecha inicio -fecha fin del empeño |
 | Datos salida| recibo |
-| Actor | usuario |
+| Actor | sistema |
 | Precondiciones  | Ingresar producto para empeño(click en agregar) |
 | Postcondiciones | N/A |
 
