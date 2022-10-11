@@ -15,7 +15,9 @@
 -------
 [Diagrama Casos de Uso](Diagrama_Casos)
 -------
-[Documentación Casos de Uso](Documentacion_Casos)
+[Diagrama](Diagrama1)
+-------
+[Diagrama UML](Diagrama2)
 -------
 ## Construcción
 -------
