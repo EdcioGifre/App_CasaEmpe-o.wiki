@@ -9,8 +9,6 @@
 -------
 [Lista Requerimientos](Lista_Req)
 -------
-[Acta Requerimientos](Acta_Req)
--------
 ## Diseño
 -------
 [Diagrama Casos de Uso](Diagrama_Casos)
