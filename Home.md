@@ -10,4 +10,7 @@ ING. Giovanny Alexander Briceño Riveros
 ESTUDIANTE:
 Fredy Ussa
 
+
+fussac@ucentral.edu.co
+
 2022
