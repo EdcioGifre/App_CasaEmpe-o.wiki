@@ -13,9 +13,9 @@
 -------
 [Diagrama Casos de Uso](Diagrama_Casos)
 -------
-[Diagrama](Diagrama1)
+[Modelo de Dominio](Modelo_Dominio)
 -------
-[Diagrama UML](Diagrama2)
+[Diagrama de Clases](Diagrama2)
 -------
 ## Construcción
 -------
